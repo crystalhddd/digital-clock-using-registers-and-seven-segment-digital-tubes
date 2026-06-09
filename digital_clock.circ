@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="4.1.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v4.1.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+    <tool name="Constant">
+      <a name="value" val="0x6"/>
+      <a name="width" val="4"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="Counter_10"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="9" map="Button2" name="Poke Tool"/>
+    <tool lib="9" map="Button3" name="Menu Tool"/>
+    <tool lib="9" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="9" name="Poke Tool"/>
+    <tool lib="9" name="Edit Tool"/>
+    <tool lib="9" name="Wiring Tool"/>
+    <tool lib="9" name="Text Tool"/>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+    <tool lib="1" name="XOR Gate"/>
+    <tool lib="1" name="NAND Gate"/>
+    <tool lib="1" name="NOR Gate"/>
+    <sep/>
+    <tool lib="5" name="D Flip-Flop"/>
+    <tool lib="5" name="Register"/>
+  </toolbar>
+  <circuit name="Counter_10">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Counter_10"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="4.0"/>
+    <comp lib="0" loc="(290,200)" name="Constant">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(370,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(400,260)" name="Constant"/>
+    <comp lib="0" loc="(460,60)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(580,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="type" val="output"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(590,50)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(610,280)" name="Constant">
+      <a name="value" val="0xa"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(370,190)" name="Adder">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(530,50)" name="Comparator">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(680,270)" name="Comparator">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="5" loc="(420,210)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="width" val="4"/>
+    </comp>
+    <wire from="(290,200)" to="(330,200)"/>
+    <wire from="(320,130)" to="(320,180)"/>
+    <wire from="(320,130)" to="(390,130)"/>
+    <wire from="(320,180)" to="(330,180)"/>
+    <wire from="(370,190)" to="(400,190)"/>
+    <wire from="(370,280)" to="(420,280)"/>
+    <wire from="(390,130)" to="(500,130)"/>
+    <wire from="(390,40)" to="(390,130)"/>
+    <wire from="(390,40)" to="(490,40)"/>
+    <wire from="(400,190)" to="(400,240)"/>
+    <wire from="(400,240)" to="(420,240)"/>
+    <wire from="(400,260)" to="(420,260)"/>
+    <wire from="(450,300)" to="(450,420)"/>
+    <wire from="(450,420)" to="(720,420)"/>
+    <wire from="(460,60)" to="(490,60)"/>
+    <wire from="(480,240)" to="(500,240)"/>
+    <wire from="(500,130)" to="(500,170)"/>
+    <wire from="(500,170)" to="(500,240)"/>
+    <wire from="(500,170)" to="(610,170)"/>
+    <wire from="(500,240)" to="(520,240)"/>
+    <wire from="(520,210)" to="(520,240)"/>
+    <wire from="(520,210)" to="(590,210)"/>
+    <wire from="(530,50)" to="(550,50)"/>
+    <wire from="(550,50)" to="(550,90)"/>
+    <wire from="(550,90)" to="(620,90)"/>
+    <wire from="(580,240)" to="(590,240)"/>
+    <wire from="(590,210)" to="(590,240)"/>
+    <wire from="(590,50)" to="(620,50)"/>
+    <wire from="(610,170)" to="(610,260)"/>
+    <wire from="(610,260)" to="(640,260)"/>
+    <wire from="(610,280)" to="(640,280)"/>
+    <wire from="(620,50)" to="(620,90)"/>
+    <wire from="(680,270)" to="(720,270)"/>
+    <wire from="(720,270)" to="(720,420)"/>
+  </circuit>
+  <circuit name="Counter_6">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="Counter_6"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="4.0"/>
+    <comp lib="0" loc="(290,200)" name="Constant">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(370,280)" name="Pin">
+      <a name="appearance" val="classic"/>
+    </comp>
+    <comp lib="0" loc="(400,260)" name="Constant"/>
+    <comp lib="0" loc="(460,60)" name="Constant">
+      <a name="value" val="0x0"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(580,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="type" val="output"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(590,50)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(610,280)" name="Constant">
+      <a name="value" val="0x6"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(370,190)" name="Adder">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(530,50)" name="Comparator">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="3" loc="(680,270)" name="Comparator">
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="5" loc="(420,210)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="width" val="4"/>
+    </comp>
+    <wire from="(290,200)" to="(330,200)"/>
+    <wire from="(320,130)" to="(320,180)"/>
+    <wire from="(320,130)" to="(390,130)"/>
+    <wire from="(320,180)" to="(330,180)"/>
+    <wire from="(370,190)" to="(400,190)"/>
+    <wire from="(370,280)" to="(420,280)"/>
+    <wire from="(390,130)" to="(500,130)"/>
+    <wire from="(390,40)" to="(390,130)"/>
+    <wire from="(390,40)" to="(490,40)"/>
+    <wire from="(400,190)" to="(400,240)"/>
+    <wire from="(400,240)" to="(420,240)"/>
+    <wire from="(400,260)" to="(420,260)"/>
+    <wire from="(450,300)" to="(450,420)"/>
+    <wire from="(450,420)" to="(720,420)"/>
+    <wire from="(460,60)" to="(490,60)"/>
+    <wire from="(480,240)" to="(500,240)"/>
+    <wire from="(500,130)" to="(500,170)"/>
+    <wire from="(500,170)" to="(500,240)"/>
+    <wire from="(500,170)" to="(610,170)"/>
+    <wire from="(500,240)" to="(520,240)"/>
+    <wire from="(520,210)" to="(520,240)"/>
+    <wire from="(520,210)" to="(590,210)"/>
+    <wire from="(530,50)" to="(550,50)"/>
+    <wire from="(550,50)" to="(550,90)"/>
+    <wire from="(550,90)" to="(620,90)"/>
+    <wire from="(580,240)" to="(590,240)"/>
+    <wire from="(590,210)" to="(590,240)"/>
+    <wire from="(590,50)" to="(620,50)"/>
+    <wire from="(610,170)" to="(610,260)"/>
+    <wire from="(610,260)" to="(640,260)"/>
+    <wire from="(610,280)" to="(640,280)"/>
+    <wire from="(620,50)" to="(620,90)"/>
+    <wire from="(680,270)" to="(720,270)"/>
+    <wire from="(720,270)" to="(720,420)"/>
+  </circuit>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="32.0"/>
+    <comp lib="0" loc="(630,680)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="6" loc="(1040,550)" name="Hex Digit Display"/>
+    <comp lib="6" loc="(1100,550)" name="Hex Digit Display"/>
+    <comp lib="6" loc="(450,540)" name="Hex Digit Display"/>
+    <comp lib="6" loc="(510,540)" name="Hex Digit Display"/>
+    <comp loc="(1130,680)" name="Counter_6"/>
+    <comp loc="(300,670)" name="Counter_10"/>
+    <comp loc="(540,670)" name="Counter_6"/>
+    <comp loc="(890,680)" name="Counter_10"/>
+    <wire from="(1040,550)" to="(1040,590)"/>
+    <wire from="(1040,590)" to="(1160,590)"/>
+    <wire from="(1100,550)" to="(1100,630)"/>
+    <wire from="(1130,680)" to="(1190,680)"/>
+    <wire from="(1130,700)" to="(1160,700)"/>
+    <wire from="(1160,590)" to="(1160,700)"/>
+    <wire from="(1190,680)" to="(1190,760)"/>
+    <wire from="(300,670)" to="(320,670)"/>
+    <wire from="(300,690)" to="(310,690)"/>
+    <wire from="(310,620)" to="(310,690)"/>
+    <wire from="(310,620)" to="(510,620)"/>
+    <wire from="(40,670)" to="(40,760)"/>
+    <wire from="(40,670)" to="(80,670)"/>
+    <wire from="(40,760)" to="(1190,760)"/>
+    <wire from="(450,540)" to="(450,580)"/>
+    <wire from="(450,580)" to="(570,580)"/>
+    <wire from="(510,540)" to="(510,620)"/>
+    <wire from="(540,690)" to="(570,690)"/>
+    <wire from="(570,580)" to="(570,690)"/>
+    <wire from="(630,680)" to="(670,680)"/>
+    <wire from="(890,680)" to="(910,680)"/>
+    <wire from="(890,700)" to="(900,700)"/>
+    <wire from="(900,630)" to="(1100,630)"/>
+    <wire from="(900,630)" to="(900,700)"/>
+  </circuit>
+</project>
